@@ -1,3 +1,8 @@
+### Version 2.00.02
+- .toc files have been updated; Addon works with version: 12.0.1.
+
+---
+
 ### Version 2.00.01
 - Some minor changes in UI of options; Notes have something to say.
 
