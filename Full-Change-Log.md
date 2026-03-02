@@ -1,3 +1,9 @@
+### Version 2.01.00
+- New feature
+- Now, you can bind a specific Equipment Set to a specific Talent Loadout.
+
+---
+
 ### Version 2.00.02
 - .toc files have been updated; Addon works with version: 12.0.1.
 
