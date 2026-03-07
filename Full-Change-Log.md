@@ -1,3 +1,8 @@
+### Version 2.01.01
+- Bug has been exterminated; no more lua errors caused by the saved variables.
+
+---
+
 ### Version 2.01.00
 - New feature
 - Now, you can bind a specific Equipment Set to a specific Talent Loadout.
