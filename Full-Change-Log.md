@@ -1,3 +1,8 @@
+### Version 2.01.02
+- Some minor corrections over the Tool Tip while you're in the options.
+
+---
+
 ### Version 2.01.01
 - Bug has been exterminated; no more lua errors caused by the saved variables.
 
