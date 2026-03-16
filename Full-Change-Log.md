@@ -1,3 +1,9 @@
+### Version 2.01.03
+- Bug has been exterminated; no more sound of the equipment set when you already in that set.
+- New feature: now you can hoover over the character micro-button to check your spec, talents, hero, equipment set and loot spec.
+
+---
+
 ### Version 2.01.02
 - Some minor corrections over the Tool Tip while you're in the options.
 
