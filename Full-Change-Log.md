@@ -1,7 +1,7 @@
 ## Version 2.01.05
 - Bug has been exterminated; fix the issues with the equipment and talent buttons in options.
 - Bug has been exterminated; now when you change talent loadout your character will equip the equipment set that is bound to.
-- Some notes have been written in the talents options. (please read them)
+- Some notes have been written in the talent's options. (please read them)
 - Some minor changes over the UI of options.
 
 ---
