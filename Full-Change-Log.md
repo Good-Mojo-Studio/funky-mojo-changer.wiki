@@ -1,3 +1,8 @@
+## Version 2.01.06
+- Bug has been exterminated; no more lua errors when using the option panel.
+
+---
+
 ## Version 2.01.05
 - Bug has been exterminated; fix the issues with the equipment and talent buttons in options.
 - Bug has been exterminated; now when you change talent loadout your character will equip the equipment set that is bound to.
