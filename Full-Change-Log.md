@@ -1,3 +1,8 @@
+## Version 2.01.07
+- .toc files have been updated; Addon works with version: 12.0.5
+
+---
+
 ## Version 2.01.06
 - Bug has been exterminated; no more lua errors when using the option panel.
 
