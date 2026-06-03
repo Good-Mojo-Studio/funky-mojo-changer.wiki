@@ -1,3 +1,10 @@
+## Version 2.01.08
+- Bug has been exterminated; no more lua errors when you hoover over the character button
+- Tooltip of the character has been removed
+- Some minor changes over the .toc files
+
+---
+
 ## Version 2.01.07
 - .toc files have been updated; Addon works with version: 12.0.5
 
