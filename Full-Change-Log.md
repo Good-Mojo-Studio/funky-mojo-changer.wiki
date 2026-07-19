@@ -1,3 +1,12 @@
+## Version 2.02.00
+- Bug has been exterminated; no more lua errors
+- .toc files have been updated; Addon works with version: 12.0.7
+- Tooltip of the character has been removed
+- The equipment set option has been removed
+- Some minor changes over the Options UI
+
+---
+
 ## Version 2.01.08
 - Bug has been exterminated; no more lua errors when you hoover over the character button
 - Tooltip of the character has been removed
