@@ -1,3 +1,8 @@
+## Version 2.02.01
+- Some minor changes over the Options code; FMC tries to be slimmer
+
+---
+
 ## Version 2.02.00
 - Bug has been exterminated; no more lua errors
 - .toc files have been updated; Addon works with version: 12.0.7
