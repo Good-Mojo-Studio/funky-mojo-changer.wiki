@@ -1,3 +1,8 @@
+## Version 2.02.02
+- Some minor changes over the Main code; FMC tries to be slimmer
+
+---
+
 ## Version 2.02.01
 - Some minor changes over the Options code; FMC tries to be slimmer
 
