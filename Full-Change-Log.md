@@ -1,3 +1,9 @@
+## Version 2.02.03
+- Bug has been exterminated; Talents buttons should work properly now
+- New notes have been added to the Talent Frame and to the Options panels
+
+---
+
 ## Version 2.02.02
 - Some minor changes over the Main code; FMC tries to be slimmer
 
