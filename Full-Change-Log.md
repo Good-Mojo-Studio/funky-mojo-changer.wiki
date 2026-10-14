@@ -1,3 +1,8 @@
+## Version 2.02.05
+- .toc files have been updated; Addon works with version: 12.01.05
+
+---
+
 ## Version 2.02.04
 - .toc files have been updated; Addon works with version: 12.01.00
 - Bug has been exterminated; The notes to the Talent Frame should work properly now
